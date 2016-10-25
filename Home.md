@@ -16,6 +16,12 @@ Préstamo:
 permite registrar un préstamo a un usuario con los siguientes campos
 Nombre, fecha inicial, fecha final, valor y porcentaje
 
+Inicio de sesión
+Permite iniciar sesión con un usuario previamente registrado 
+
+Registro
+permite registrar un usuario que no exista
+
 
 
  
