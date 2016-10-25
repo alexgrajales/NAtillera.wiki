@@ -1,6 +1,6 @@
-bienvenido a NAtillera wiki!
+### ## # ## bienvenido A Natillera wiki!
 
-Pagina principal
+## Pagina principal
 
 En esta pagina se encuentran las siguientes opciones de menú
 
