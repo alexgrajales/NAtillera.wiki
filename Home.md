@@ -1,4 +1,4 @@
-bienvenido A Natillera wiki!
+**bienvenido A Natillera wiki!**
 
 ## Pagina principal
 
